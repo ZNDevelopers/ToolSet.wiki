@@ -1,0 +1,1 @@
+Hey! I see that you're on the ToolSet Wiki! If you have any issues with ToolSet, remember to post it on the [issues page](https://github.com/ZNDevelopers/ToolSet-Issues/issues/) so that we can fix it!
